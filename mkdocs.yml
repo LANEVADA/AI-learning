@@ -1,0 +1,120 @@
+site_name: AI From Zero
+site_description: Learning LLMs, VLMs and Reinforcement Learning from first principles
+site_author: Shu Yang
+
+theme:
+  name: material
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed
+  - admonition
+  - attr_list
+  - md_in_html
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Roadmap: roadmap.md
+
+  - Chapter 0 — Prerequisites:
+      - Overview: chapter-0/index.md
+      - Linear Algebra: chapter-0/linear-algebra.md
+      - Probability: chapter-0/probability.md
+      - Optimization: chapter-0/optimization.md
+      - PyTorch: chapter-0/pytorch.md
+
+  - Chapter 1 — Neural Networks:
+      - Overview: chapter-1/index.md
+      - Perceptron: chapter-1/perceptron.md
+      - Backpropagation: chapter-1/backpropagation.md
+      - MLP: chapter-1/mlp.md
+      - Training: chapter-1/training.md
+
+  - Chapter 2 — Language Models:
+      - Overview: chapter-2/index.md
+      - Tokenization: chapter-2/tokenization.md
+      - Embeddings: chapter-2/embeddings.md
+      - RNN: chapter-2/rnn.md
+      - LSTM: chapter-2/lstm.md
+
+  - Chapter 3 — Transformers:
+      - Overview: chapter-3/index.md
+      - Attention: chapter-3/attention.md
+      - Multi-Head Attention: chapter-3/multi-head-attention.md
+      - Positional Encoding: chapter-3/positional-encoding.md
+      - Transformer: chapter-3/transformer.md
+
+  - Chapter 4 — LLMs:
+      - Overview: chapter-4/index.md
+      - GPT: chapter-4/gpt.md
+      - Pretraining: chapter-4/pretraining.md
+      - Scaling: chapter-4/scaling.md
+      - Fine-Tuning: chapter-4/fine-tuning.md
+      - Inference: chapter-4/inference.md
+
+  - Chapter 5 — Reinforcement Learning:
+      - Overview: chapter-5/index.md
+      - MDP: chapter-5/mdp.md
+      - Bellman Equations: chapter-5/bellman.md
+      - Q-Learning: chapter-5/q-learning.md
+      - DQN: chapter-5/dqn.md
+      - Policy Gradients: chapter-5/policy-gradient.md
+      - Actor Critic: chapter-5/actor-critic.md
+      - PPO: chapter-5/ppo.md
+
+  - Chapter 6 — RL + LLMs:
+      - Overview: chapter-6/index.md
+      - Reward Models: chapter-6/reward-model.md
+      - RLHF: chapter-6/rlhf.md
+      - PPO for LLMs: chapter-6/ppo-llm.md
+      - DPO: chapter-6/dpo.md
+      - GRPO: chapter-6/grpo.md
+
+  - Chapter 7 — Computer Vision:
+      - Overview: chapter-7/index.md
+      - CNN: chapter-7/cnn.md
+      - Vision Transformer: chapter-7/vit.md
+      - CLIP: chapter-7/clip.md
+      - Vision Encoders: chapter-7/vision-encoder.md
+
+  - Chapter 8 — VLMs:
+      - Overview: chapter-8/index.md
+      - Vision-Language Alignment: chapter-8/alignment.md
+      - Projectors: chapter-8/projector.md
+      - Multimodal LLMs: chapter-8/multimodal-llm.md
+      - Visual Question Answering: chapter-8/vqa.md
+      - Visual Reasoning: chapter-8/reasoning.md
+
+  - Chapter 9 — Agents:
+      - Overview: chapter-9/index.md
+      - Tool Use: chapter-9/tool-use.md
+      - Planning: chapter-9/planning.md
+      - Memory: chapter-9/memory.md
+      - Multimodal Agents: chapter-9/multimodal-agents.md
